@@ -1,0 +1,28 @@
+{
+ "client": "Demo Telecom (generic ISP)",
+ "intro": {
+  "en": "Hi, I'm Ringa, an AI support assistant. I can solve internet, billing and account problems 24/7, and hand you to a human any time.",
+  "ar": "مرحباً، أنا رينغا، مساعد دعم ذكي. أحلّ مشاكل الإنترنت والفواتير والحساب على مدار الساعة، ويمكنني تحويلك إلى موظف في أي وقت.",
+  "fr": "Bonjour, je suis Ringa, assistant de support IA. Je règle vos problèmes d'internet, de facturation et de compte 24h/24, et je peux vous passer un humain à tout moment."
+ },
+ "menu": {
+  "en": {"body":"How can I help you today?","button":"Choose topic","items":[["internet","Internet / connection","Slow or no internet"],["billing","Billing","Invoices, payments, charges"],["account","Account / login","Password, activation"],["human","Talk to a human","Hand over to an agent"]]},
+  "ar": {"body":"كيف يمكنني مساعدتك اليوم؟","button":"اختر الموضوع","items":[["internet","الإنترنت / الاتصال","بطء أو انقطاع"],["billing","الفواتير","فواتير ودفعات"],["account","الحساب / الدخول","كلمة السر والتفعيل"],["human","التحدث مع موظف","تحويل إلى موظف"]]},
+  "fr": {"body":"Comment puis-je vous aider ?","button":"Choisir","items":[["internet","Internet / connexion","Lent ou coupé"],["billing","Facturation","Factures, paiements"],["account","Compte / connexion","Mot de passe, activation"],["human","Parler à un humain","Passer à un agent"]]}
+ },
+ "flows": {
+  "internet": {
+   "steps": {
+    "en": ["Let's fix it. Step 1: is the router powered on, with the POWER and LOS/WAN lights steady (LOS must NOT be red)?","Step 2: unplug the router for 30 seconds, plug it back in and wait 2 minutes. Is internet back?","Step 3: on your phone, forget the Wi-Fi and reconnect, or try a cable. Does it work on any device?"],
+    "ar": ["لنصلحها. الخطوة 1: هل الراوتر مفتوح وأضواء POWER وWAN ثابتة (ضوء LOS يجب ألا يكون أحمر)؟","الخطوة 2: افصل الراوتر 30 ثانية ثم أعد تشغيله وانتظر دقيقتين. هل عاد الإنترنت؟","الخطوة 3: انسَ شبكة الواي فاي ثم اتصل من جديد أو جرّب كابل. هل يعمل على أي جهاز؟"],
+    "fr": ["Réglons ça. Étape 1 : le routeur est-il allumé, voyants POWER et WAN fixes (LOS ne doit PAS être rouge) ?","Étape 2 : débranchez le routeur 30 secondes, rebranchez et attendez 2 minutes. Internet est-il revenu ?","Étape 3 : oubliez le Wi-Fi et reconnectez-vous, ou essayez un câble. Ça marche sur un appareil ?"]},
+   "escalate": {"en":"Red LOS light usually means a line/fiber fault on our side. I'm opening a ticket and passing you to a technician.","ar":"ضوء LOS الأحمر يعني غالباً عطلاً في الخط من جهتنا. سأفتح تذكرة وأحوّلك إلى فني.","fr":"Un LOS rouge indique généralement une panne de ligne de notre côté. J'ouvre un ticket et vous passe un technicien."}
+  },
+  "billing": {"answer":{"en":"Your invoice is issued on the 1st of each month and is due by the 10th. You can pay by OMT, Whish, or at any branch. Late fee: none within 5 days. Tell me what looks wrong (amount, double charge, missing payment) and I'll check it.","ar":"تصدر الفاتورة في الأول من كل شهر وتستحق قبل العاشر. الدفع عبر OMT أو Whish أو في أي فرع. لا غرامة خلال 5 أيام. أخبرني ما المشكلة (المبلغ، دفع مزدوج، دفعة غير مسجلة) وسأتحقق.","fr":"Votre facture est émise le 1er du mois, due le 10. Paiement via OMT, Whish ou en agence. Pas de pénalité sous 5 jours. Dites-moi ce qui cloche (montant, double prélèvement, paiement manquant) et je vérifie."}},
+  "account": {"answer":{"en":"For login: use 'Forgot password' on the portal, we send a code by SMS. Account not active after payment? Activation takes up to 15 minutes. Which one is yours: password reset or activation?","ar":"لتسجيل الدخول: اختر 'نسيت كلمة السر' وسنرسل رمزاً برسالة نصية. الحساب غير مفعّل بعد الدفع؟ التفعيل يستغرق حتى 15 دقيقة. أيهما مشكلتك: إعادة كلمة السر أم التفعيل؟","fr":"Connexion : utilisez 'Mot de passe oublié' sur le portail, un code est envoyé par SMS. Compte inactif après paiement ? L'activation prend jusqu'à 15 minutes. Quel est votre cas : mot de passe ou activation ?"}},
+  "human": {"answer":{"en":"Sure. I'm notifying a human agent now; they will reply on this chat during working hours (Mon-Sat 9-18). Your ticket: {ticket}.","ar":"حسناً. أبلغت موظفاً الآن وسيرد عليك هنا خلال ساعات العمل (الاثنين-السبت 9-18). رقم التذكرة: {ticket}.","fr":"Bien sûr. Je préviens un agent, il répondra ici pendant les heures ouvrées (lun-sam 9h-18h). Ticket : {ticket}."}}
+ },
+ "yes_words": ["yes","y","ok","works","fixed","نعم","اه","أيوه","ايوه","oui","ça marche","ca marche","resolved","تم"],
+ "no_words": ["no","not","still","nope","لا","مش","ما","non","pas","toujours"],
+ "keywords": {"internet":["internet","wifi","wi-fi","slow","connection","router","انترنت","إنترنت","بطيء","راوتر","واي فاي","lent","connexion","routeur"],"billing":["bill","invoice","payment","charge","فاتورة","دفع","facture","paiement"],"account":["password","login","account","activate","كلمة","حساب","دخول","mot de passe","compte"],"human":["human","agent","person","موظف","شخص","humain","conseiller"]}
+}

@@ -1,0 +1,14 @@
+.env
+.env-notes
+.env.*
+!.env.example
+*.pid
+*.log
+__pycache__/
+*.pyc
+.venv/
+venv/
+tunnel_url.txt
+secrets/
+wa_token
+run_live.sh

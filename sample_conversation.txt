@@ -1,0 +1,45 @@
+=== English: internet flow via menu ===
+en USER: Hi
+  RINGA: Hi, I'm Ringa, an AI support assistant. I can solve internet, billing and account problems 24/7, and hand you to a human any time.
+  RINGA: How can I help you today? [Choose topic]
+     ▢ Internet / connection  (internet)
+     ▢ Billing  (billing)
+     ▢ Account / login  (account)
+     ▢ Talk to a human  (human)
+en USER: [tapped internet]
+  RINGA: Let's fix it. Step 1: is the router powered on, with the POWER and LOS/WAN lights steady (LOS must NOT be red)?
+en USER: yes it is on, LOS is off
+  RINGA: Step 2: unplug the router for 30 seconds, plug it back in and wait 2 minutes. Is internet back?
+en USER: no, still nothing
+  RINGA: Step 3: on your phone, forget the Wi-Fi and reconnect, or try a cable. Does it work on any device?
+en USER: yes works now
+  RINGA: Glad it's fixed! Anything else?
+  RINGA: How can I help you today? [Choose topic]
+     ▢ Internet / connection  (internet)
+     ▢ Billing  (billing)
+     ▢ Account / login  (account)
+     ▢ Talk to a human  (human)
+
+=== Arabic: free text -> billing ===
+ar USER: مرحبا عندي مشكلة بالفاتورة
+  RINGA: مرحباً، أنا رينغا، مساعد دعم ذكي. أحلّ مشاكل الإنترنت والفواتير والحساب على مدار الساعة، ويمكنني تحويلك إلى موظف في أي وقت.
+  RINGA: تصدر الفاتورة في الأول من كل شهر وتستحق قبل العاشر. الدفع عبر OMT أو Whish أو في أي فرع. لا غرامة خلال 5 أيام. أخبرني ما المشكلة (المبلغ، دفع مزدوج، دفعة غير مسجلة) وسأتحقق.
+
+=== French: slow wifi, then human ===
+fr USER: Bonjour, mon internet est lent
+  RINGA: Bonjour, je suis Ringa, assistant de support IA. Je règle vos problèmes d'internet, de facturation et de compte 24h/24, et je peux vous passer un humain à tout moment.
+  RINGA: Réglons ça. Étape 1 : le routeur est-il allumé, voyants POWER et WAN fixes (LOS ne doit PAS être rouge) ?
+fr USER: le voyant LOS est rouge
+  RINGA: Un LOS rouge indique généralement une panne de ligne de notre côté. J'ouvre un ticket et vous passe un technicien.
+  RINGA: Bien sûr. Je préviens un agent, il répondra ici pendant les heures ouvrées (lun-sam 9h-18h). Ticket : RG-77145.
+
+=== English: talk to a human ===
+h USER: hello
+  RINGA: Hi, I'm Ringa, an AI support assistant. I can solve internet, billing and account problems 24/7, and hand you to a human any time.
+  RINGA: How can I help you today? [Choose topic]
+     ▢ Internet / connection  (internet)
+     ▢ Billing  (billing)
+     ▢ Account / login  (account)
+     ▢ Talk to a human  (human)
+h USER: [tapped human]
+  RINGA: Sure. I'm notifying a human agent now; they will reply on this chat during working hours (Mon-Sat 9-18). Your ticket: RG-77145.

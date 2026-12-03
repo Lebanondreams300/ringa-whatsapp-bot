@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: ringa-whatsapp-bot
+    runtime: python
+    plan: free
+    buildCommand: echo ok
+    startCommand: python3 server.py
+    healthCheckPath: /
+    envVars:
+      - key: WA_ACCESS_TOKEN
+        sync: false
+      - key: WA_PHONE_NUMBER_ID
+        sync: false
+      - key: WA_VERIFY_TOKEN
+        sync: false
+      - key: WA_APP_SECRET
+        sync: false
+      - key: LLM_API_KEY
+        sync: false
